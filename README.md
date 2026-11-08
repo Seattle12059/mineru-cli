@@ -22,9 +22,9 @@ pipx install .
 从 GitHub 安装：
 
 ```bash
-uv tool install git+https://github.com/your-name/mineru-cli
+uv tool install git+https://github.com/Seattle12059/mineru-cli
 # 或
-pipx install git+https://github.com/your-name/mineru-cli
+pipx install git+https://github.com/Seattle12059/mineru-cli
 ```
 
 Windows 上同样使用 `uv tool install` / `pipx install`，无需 WSL。

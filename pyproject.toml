@@ -18,7 +18,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-name/mineru-cli"
+Homepage = "https://github.com/Seattle12059/mineru-cli"
 
 [project.scripts]
 mineru = "mineru_cli.cli:main"
