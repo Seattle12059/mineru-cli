@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mineru-cli"
+version = "0.1.0"
+description = "A tiny, dependency-free CLI for MinerU cloud PDF parsing: PDF -> Markdown + images"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "seattle" }]
+keywords = ["mineru", "pdf", "markdown", "ocr", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-name/mineru-cli"
+
+[project.scripts]
+mineru = "mineru_cli.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mineru_cli"]
