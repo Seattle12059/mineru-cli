@@ -6,3 +6,4 @@ dist/
 build/
 mineru-out/
 .DS_Store
+key.env
